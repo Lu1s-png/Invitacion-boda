@@ -1,0 +1,169 @@
+/* Fuente romántica */
+body {
+  font-family: 'Parisienne', cursive;
+  margin: 0;
+  background: url(nuevo_fondo.jpg) center/cover no-repeat;
+  color: #333;
+}
+
+/* Contenedor general */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Sección de inicio */
+.Inicio {
+  text-align: center;
+  background: url('boda.jpg') center/cover no-repeat;
+  color: #000;
+  padding: 100px 20px;
+  border-bottom: 4px solid #d4af37;
+  border-radius: 70px 0 70px 0;
+}
+
+.Inicio h1,
+.Inicio h4,
+.Inicio p {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+.Inicio h1 {
+  font-size: 3em;
+  margin-bottom: 0.2em;
+}
+
+.Inicio h4 {
+  font-size: 2em;
+  margin-top: 0;
+}
+
+.Inicio p {
+  font-size: 1.2em;
+  line-height: 1.6em;
+}
+
+/* Timer */
+.timer {
+  text-align: center;
+  font-size: 1.5em;
+  font-weight: bold;
+  color: #d4af37;
+  padding: 30px 0;
+  border-bottom: 2px solid #eee;
+}
+
+/* Contenedor de detalles y mapa en dos columnas */
+.container.detalles-mapa {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  /* centra ambos bloques */
+  align-items: flex-start;
+}
+
+/* Bloque detalles */
+.detalles {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+  /* centra el texto */
+}
+
+.detalles h2 {
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+.detalles p {
+  font-size: 1.1em;
+  line-height: 1.6em;
+}
+
+/* Bloque mapa */
+.mapa {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.mapa h2 {
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+.mapa iframe {
+  width: 100%;
+  max-width: 400px;
+  height: 250px;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+}
+
+/* Responsividad */
+@media (max-width: 768px) {
+  .Inicio {
+    padding: 60px 15px;
+    border-radius: 40px 0 40px 0;
+  }
+
+  .Inicio h1 {
+    font-size: 2.2em;
+  }
+
+  .Inicio h4 {
+    font-size: 1.6em;
+  }
+
+  .Inicio p {
+    font-size: 1em;
+  }
+
+  .timer {
+    font-size: 1.2em;
+    padding: 20px 0;
+  }
+
+  /* Mantener dos columnas incluso en pantallas pequeñas */
+  .container.detalles-mapa {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .mapa iframe {
+    height: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Inicio {
+    padding: 40px 10px;
+  }
+
+  .Inicio h1 {
+    font-size: 1.8em;
+  }
+
+  .Inicio h4 {
+    font-size: 1.4em;
+  }
+
+  .Inicio p {
+    font-size: 0.95em;
+  }
+
+  .timer {
+    font-size: 1em;
+  }
+
+  .mapa iframe {
+    height: 180px;
+  }
+
+  .detalles p {
+    font-size: 1.3em;
+    line-height: 1.9em;
+  }
+}
